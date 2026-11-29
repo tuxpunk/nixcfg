@@ -76,8 +76,8 @@
     settings = {
       session = [
         {
-          name = "sf";
-          path = "~/git/tuxpunk/sf";
+          name = "pka";
+          path = "~/git/tuxpunk/pka";
           startup_command = "tmux rename-window editor && nvim .";
           windows = ["agent" "git" "checks" "repl" "notebook" "scratch"];
         }
