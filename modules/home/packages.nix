@@ -39,5 +39,6 @@
       codex
       vscode
       unrar
+      qbittorrent
     ];
 }
